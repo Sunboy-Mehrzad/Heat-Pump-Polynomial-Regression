@@ -1,0 +1,9 @@
+Rule,Records
+All records,5277
+Non-finite Q/E ratio (E = 0),7
+Q/E ratio > 6,136
+= Original dataset (Part A),5134
+Outside heating season (date or OAT >= 60 F),1124
+Standby: operating demand = 0 (E ~ 0.013 kWh),236
+Heat-meter dropout: Q = 0 while unit operating,214
+= Heating-operation dataset (Part B),3560
