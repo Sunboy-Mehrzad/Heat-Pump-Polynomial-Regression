@@ -1,0 +1,139 @@
+{
+  "Config": {
+    "data_file": "For_Code_New.xlsx",
+    "output_dir": "regression_results",
+    "sheet_name": 0,
+    "timestamp_column": null,
+    "season_start": "2020-10-01",
+    "season_end_exclusive": "2021-05-02",
+    "max_oat": 60.0,
+    "cop_limit": 6.0,
+    "random_state": 42,
+    "part_a_max_degree": 10,
+    "part_b_max_degree": 8,
+    "cv_splits": 5,
+    "cv_gap_records": 0,
+    "ridge_alphas": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ],
+    "percentage_floor": 0.1,
+    "interval_hours": 1.0,
+    "run_sensitivity": true,
+    "run_daily": true
+  },
+  "Workbook_sha256": "04b1bcfc9a59601e46fd74bcb12049caee9eb32a574b5845cb02117ab78fb974",
+  "Versions": {
+    "Python": "3.12.16",
+    "NumPy": "2.3.5",
+    "pandas": "2.2.3",
+    "SciPy": "1.17.0",
+    "BLAS": [
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "blas",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "prefix": "libscipy_openblas",
+        "version": "0.3.30",
+        "threading_layer": "pthreads",
+        "architecture": "SkylakeX"
+      },
+      {
+        "user_api": "openmp",
+        "internal_api": "openmp",
+        "num_threads": 9,
+        "prefix": "libgomp",
+        "version": null
+      }
+    ],
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "Protocol": "Part A historical random split; Part B forward CV on development only; final test excluded from tuning",
+  "Supplied_PDF_scores_used_for_computation": false,
+  "Timestamp_audit": {
+    "Invalid_N": 0,
+    "Repeated_N": 1,
+    "Transitions_N": 5276,
+    "Exactly_one_hour_N": 5227,
+    "Gaps_over_one_hour_N": 49
+  },
+  "System_demand_energy_median_abs_difference_kWh": 1.1589999999728207e-06,
+  "Part_A": {
+    "Best_random_split_degree": 4,
+    "Extreme_pct_N": 377,
+    "Negative_prediction_N": 10,
+    "Extreme_pct_removed_from_B_N": 273,
+    "Random_validation_APE_above50_N": 89
+  },
+  "Part_B": {
+    "Selected_degree": 1,
+    "Selected_ridge_alpha": 10.0,
+    "Final_test_used_in_selection": false,
+    "Split_dates": [
+      {
+        "Split": "training",
+        "N": 2136,
+        "Start": "2020-10-02 02:00:00",
+        "End": "2021-01-30 16:00:00"
+      },
+      {
+        "Split": "validation",
+        "N": 712,
+        "Start": "2021-01-30 17:00:00",
+        "End": "2021-03-01 19:00:00"
+      },
+      {
+        "Split": "development",
+        "N": 2848,
+        "Start": "2020-10-02 02:00:00",
+        "End": "2021-03-01 19:00:00"
+      },
+      {
+        "Split": "test",
+        "N": 712,
+        "Start": "2021-03-01 20:00:00",
+        "End": "2021-04-08 23:00:00"
+      }
+    ],
+    "Selected_test_metrics": {
+      "Design": "selected_polynomial",
+      "Inputs": "Metered Average Operating Heating Demand .kW,Metered Average Heating Load kwh,Average Dry Bulb OAT .F,Average Wind Speed .mph",
+      "Degree": 1,
+      "Alpha": null,
+      "N": 712,
+      "R2": 0.972648872710804,
+      "MAE_kWh": 0.03368437817002536,
+      "RMSE_kWh": 0.04412050200221246,
+      "CVRMSE_pct": 7.590920387110536,
+      "NMBE_pct": 1.586884079243613,
+      "Measured_total_kWh": 413.833841268,
+      "Predicted_total_kWh": 407.26677792639583,
+      "Raw_negative_count": 0,
+      "High_consumption_N": 690,
+      "Low_consumption_N": 22,
+      "MAPE_high_pct": 7.017232420658136,
+      "Median_APE_high_pct": 4.648197007403073,
+      "High_APE_above20_N": 36,
+      "High_APE_above50_N": 4,
+      "MAE_low_kWh": 0.02292487984739255,
+      "Clipped_at_zero": true
+    },
+    "Residual_lag1_retained_records": 0.3701830390275081,
+    "All_test_APE_above50_N": 11
+  }
+}

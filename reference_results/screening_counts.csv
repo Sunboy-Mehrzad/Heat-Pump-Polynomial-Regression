@@ -1,0 +1,12 @@
+Rule,N
+Workbook records,5277
+Removed nonfinite Q/E,7
+Removed Q/E above threshold,136
+Removed missing/nonfinite predictors or response after ratio screen,0
+Part A retained,5134
+Removed: invalid timestamp,0
+Removed: outside heating season,1124
+Removed: zero operating demand (possible standby),236
+Removed: zero delivered heat while operating (possible dropout),214
+Removed: remaining nonpositive operating quantities,0
+Part B retained,3560

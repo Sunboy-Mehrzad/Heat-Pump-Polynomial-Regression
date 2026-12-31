@@ -1,0 +1,2 @@
+Design,N,R2,MAE_kWh,RMSE_kWh,CVRMSE_pct,NMBE_pct,Measured_total_kWh,Predicted_total_kWh,Raw_negative_count,High_consumption_N,Low_consumption_N,MAPE_high_pct,Median_APE_high_pct,High_APE_above20_N,High_APE_above50_N,MAE_low_kWh,Clipped_at_zero
+complete_day_weather_linear,16,-0.3231002491011883,4.6867679393267725,5.034376228135414,30.781905870341063,28.656509368176803,261.679767294,186.69148026477166,0,16,0,28.90594079677198,28.743459922417042,13,0,,True
