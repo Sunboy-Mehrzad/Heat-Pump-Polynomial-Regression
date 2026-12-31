@@ -2,7 +2,7 @@
 
 ## Input data
 
-Open the [DOE CADMUS-MA03 site page](https://heatpumpdata.energy.gov/data/sites/cadmus-site-ma03). Under **Data Downloads**, choose unit `cadmus_sitema03_unit1`. DOE lists the hourly CSV and the original workbook `MA_03_original.xlsx` there. The manuscript run uses the study's prepared workbook `For_Code_New.xlsx`. Obtain that workbook from the authors for an exact rerun. The public DOE files are the upstream data. An exact extraction recipe from those files to the prepared workbook was not available for verification.
+Open the [DOE CADMUS-MA03 site page](https://heatpumpdata.energy.gov/data/sites/cadmus-site-ma03). Under **Data Downloads**, choose unit `cadmus_sitema03_unit1`. DOE lists the hourly CSV and the original workbook `MA_03_original.xlsx` there. The manuscript run uses the study's prepared workbook `For_Code_New.xlsx`. The prepared workbook For_Code_New.xlsx is included in this repository for reproducing the manuscript results. The public DOE files are the upstream data. An exact extraction recipe from those files to the prepared workbook was not available for verification.
 
 The expected SHA-256 of the prepared workbook is
 `04b1bcfc9a59601e46fd74bcb12049caee9eb32a574b5845cb02117ab78fb974`.
